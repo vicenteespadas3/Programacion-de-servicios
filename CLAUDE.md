@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Coursework for *Programación de Servicios y Procesos* (PSP), 2º DAM. The repo root is not a project: it holds several **independent Maven projects** (no parent POM), each opened separately in NetBeans/IntelliJ. Code, identifiers and output messages are in Spanish; keep that convention.
+Coursework for *Programación de Servicios y Procesos* (PSP), 2º DAM. The repo root is not a project: it holds several **independent Maven projects** (no parent POM), grouped by term and unit under `1-Evaluacion/Tema-N-<Nombre>/<Proyecto>/` (see `README.md`), each opened separately in NetBeans/IntelliJ. Code, identifiers and output messages are in Spanish; keep that convention.
 
 | Project | Topic | Main class |
 |---|---|---|
@@ -29,6 +29,6 @@ The JDK is easy to get wrong. The POMs target Java 26/27 (`maven.compiler.releas
 
 ## Things that depend on the working directory and the OS
 
-- `Practica1PSP` hito 2 starts a child JVM with `java -cp target/classes com.iescavanilles.LogFilterEngine` and pipes text into it. That only works if the project has been compiled and the working directory is `Practica1PSP/`. It also uses the bare `java` from PATH, so the child process is Java 8.
+- `Practica1PSP` hito 2 starts a child JVM with `java -cp target/classes com.iescavanilles.LogFilterEngine` and pipes text into it. That only works if the project has been compiled and the working directory is `1-Evaluacion/Tema-1-Procesos/Practica1PSP/`. It also uses the bare `java` from PATH, so the child process is Java 8.
 - Several programs read or write relative files in the project folder: `datos.txt` (input for `sort`), `ejercicio7.txt`, `reporte_sistema.log`.
 - The exercises target Windows (`cmd.exe /c`, `tasklist`, `findstr`, `ping -n`). Some of them branch on `os.name` to use Linux equivalents. When adding external commands, keep or add that branching.

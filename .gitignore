@@ -1,0 +1,11 @@
+# Carpetas de compilación (se generan solas al compilar)
+target/
+build/
+out/
+bin/
+
+# Configuración personal del IDE (cambia en cada ordenador)
+.idea/workspace.xml
+.idea/dataSources.local.xml
+**/.idea/workspace.xml
+nbproject/private/

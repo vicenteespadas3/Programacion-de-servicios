@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="WorkspaceSettings">
-    <project name="Practica1PSP" path="$PROJECT_DIR$/Practica1PSP" />
-    <project name="ExamenMultiHilo" path="$PROJECT_DIR$/ExamenMultiHilo" />
-    <project name="PracticoMultiHilo" path="$PROJECT_DIR$/PracticoMultiHilo" />
-    <project name="EjerciciosDePractica" path="$PROJECT_DIR$/EjerciciosDePractica" />
-    <project name="RepasoExamenPSPtema1" path="$PROJECT_DIR$/RepasoExamenPSPtema1" />
-    <project name="MultiplayerLobby" path="$PROJECT_DIR$/MultiplayerLobby" />
+    <project name="Practica1PSP" path="$PROJECT_DIR$/1-Evaluacion/Tema-1-Procesos/Practica1PSP" />
+    <project name="ExamenMultiHilo" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-Hilos/ExamenMultiHilo" />
+    <project name="PracticoMultiHilo" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-Hilos/PracticoMultiHilo" />
+    <project name="EjerciciosDePractica" path="$PROJECT_DIR$/1-Evaluacion/Tema-1-Procesos/EjerciciosDePractica" />
+    <project name="RepasoExamenPSPtema1" path="$PROJECT_DIR$/1-Evaluacion/Tema-1-Procesos/RepasoExamenPSPtema1" />
+    <project name="MultiplayerLobby" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-Hilos/MultiplayerLobby" />
+    <project name="Unknown" path="$PROJECT_DIR$/1-Evaluacion/Tema-2-Hilos/ExamenTema2" />
     <option name="workspace" value="true" />
   </component>
 </project>
